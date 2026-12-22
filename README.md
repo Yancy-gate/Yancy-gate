@@ -1,26 +1,32 @@
-# Yancy 的工程笔记
+<p align="center">
+  <img src="./art/hello.svg" width="100%" alt="Hello, world! 我是 Yancy · Agent Infra / MCP / Local Inference">
+</p>
 
-我喜欢把每天读资料、记笔记时遇到的小麻烦写成工具。最近在研究 **Agent Infra**，尤其关心模型出错时，工具还能替人保住哪些信息。
+<p align="center"><strong>我把读新闻、做笔记时的小麻烦写成工具，也用机械臂数据做实验。</strong></p>
 
-[简报与笔记](https://github.com/Yancy-gate/obsidian-horizon-discuss) · [MCP 打包实践](https://github.com/Hust-wahaha/headroom-zh/pull/3) · [机械臂实验](https://github.com/Yancy-gate/aloha_project)
+<p align="center">
+  <a href="https://github.com/Yancy-gate/horizon-interest-boost"><img src="./art/interest.svg" width="49%" alt="Interest Boost · 从文档中提取阅读兴趣"></a>
+  <a href="https://github.com/Yancy-gate/obsidian-horizon-discuss"><img src="./art/discuss.svg" width="49%" alt="Horizon Discuss · 把简报讨论写进笔记"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/Yancy-gate/aloha_project"><img src="./art/aloha.svg" width="49%" alt="ALOHA · 机械臂动作预测"></a>
+  <a href="https://github.com/Yancy-gate/workstation-checkpoint"><img src="./art/desktop.svg" width="49%" alt="Workstation Checkpoint · 一键恢复应用和窗口布局"></a>
+</p>
 
-## 一条没打出分的新闻，该不该留下？
+<p align="center">
+  <img src="./art/tools.svg" width="100%" alt="工具箱 · Python、C++、PyTorch、JavaScript、TypeScript、Git、Docker、Linux">
+</p>
 
-假设简报只收录 5 分以上的文章。一篇拿了 4 分，另一篇因为模型超时没拿到分。原来的筛选逻辑会把两篇一起丢掉。
+<p align="center">
+  <a href="https://github.com/Hust-wahaha/headroom-zh/pull/3"><img src="./art/mcp.svg" width="49%" alt="headroom-zh #3 · MCP 独立打包与安装（上游提案）"></a>
+  <a href="https://github.com/Yancy-gate/Horizon/pull/11"><img src="./art/score.svg" width="49%" alt="Horizon #11 · 评分失败时保留条目（个人分支）"></a>
+</p>
 
-我在自己的 [Horizon 分支](https://github.com/Yancy-gate/Horizon/pull/11) 里把这几种情况拆开了。低分照常过滤，分析失败的条目标成 `Unscored`，先通过分数筛选。还有一种容易漏掉的情况：从没送去分析的条目也没有分数，它仍然要被拦住。
+<details>
+<summary>🎲 <strong>彩蛋</strong>　4 分、评分超时、从未评分，哪条新闻能过 5 分的筛选线？</summary>
 
-这样做的代价是，简报里可能多几条需要自己判断的内容。对我来说，能看见哪些条目没评成功，值得多花这点时间。
+**只有超时的那条。** 在我的 Horizon 分支里，4 分确实低于门槛，没送去评分的条目也会被拦下。请求超时则会留下 `Unscored` 标记，先通过分数筛选，留给人来判断。
 
-[看筛选函数](https://github.com/Yancy-gate/Horizon/blob/main/src/ai/scoring.py#L10-L27) · [看三个边界测试](https://github.com/Yancy-gate/Horizon/blob/main/tests/test_analyzer.py#L141-L160)
+[看筛选代码](https://github.com/Yancy-gate/Horizon/blob/main/src/ai/scoring.py#L10-L27) · [对照三个测试](https://github.com/Yancy-gate/Horizon/blob/main/tests/test_analyzer.py#L141-L160)
 
-## 从读到一条消息，到留下一页笔记
-
-**读之前**，我想让简报知道自己最近在看什么。[Interest Boost](https://github.com/Yancy-gate/horizon-interest-boost) 从文档里提取兴趣词，默认在本地做。启用大模型后，如果请求失败，就[回退到关键词提取](https://github.com/Yancy-gate/horizon-interest-boost/blob/master/tests/test_llm_extract.py#L60-L70)。
-
-**读完以后**，我常想留下讨论中的几句话，又不想把整段聊天搬进笔记。[Horizon Discuss](https://github.com/Yancy-gate/obsidian-horizon-discuss) 让我在 Obsidian 里选出值得保留的消息，再写入晨间笔记、专题页和学习日志。[试用插件](https://github.com/Yancy-gate/obsidian-horizon-discuss/releases/latest) · [看写入逻辑](https://github.com/Yancy-gate/obsidian-horizon-discuss/blob/master/main.js#L2100-L2134)
-
-## 另外两篇短记
-
-- **只装 MCP，为什么命令行却启动不了？** 在 [headroom-zh 的打包提案](https://github.com/Hust-wahaha/headroom-zh/pull/3) 里，我补上启动时需要的 FastAPI 依赖，并在 Windows 上验证了 wheel 安装、命令行启动和 Codex 识别。
-- **只取约 10% 的训练帧，机械臂动作预测会差多少？** 在 [ALOHA 离线实验](https://github.com/Yancy-gate/aloha_project) 里，我先按[完整轨迹划分数据](https://github.com/Yancy-gate/aloha_project/blob/main/scripts/02b_make_episode_splits.py#L25-L52)，再比较核心集和全量训练，避免同一段动作的相邻帧跨进训练集和测试集。
+</details>

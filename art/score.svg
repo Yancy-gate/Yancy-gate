@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="590" height="94" viewBox="0 0 590 94" role="img"><title>Horizon #11 · 评分失败的条目如何保留</title>
+<style>@media (prefers-reduced-motion:no-preference){.bob{animation:bob 4s ease-in-out infinite}.pulse{animation:pulse 3s ease-in-out infinite}.wink{animation:wink 5.5s infinite}.lift{animation:lift 3.6s ease-in-out infinite}.spin{animation:spin 9s linear infinite}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(.62)}}@keyframes wink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.07)}}@keyframes spin{to{transform:rotate(360deg)}}</style>
+<rect x="2" y="2" width="580" height="85" rx="16" fill="#191832" stroke="#191832" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="4" y="4" width="578" height="80" rx="14" fill="#fffdf5" stroke="#191832" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M17 5H83V83H17Q5 83 5 71V17Q5 5 17 5Z" fill="#b89afe"/>
+<path d="M84 6V82" stroke="#191832" stroke-width="3" stroke-dasharray="6 5"/>
+<g transform="translate(43 44)" >
+<path d="M-13 -14V13 M14 13V-6Q14 -14 6 -14H1L7 -20M1 -14L7 -8" fill="none" stroke="#191832" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-13" cy="-14" r="5" fill="#fffdf5" stroke="#191832" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-13" cy="14" r="5" fill="#fffdf5" stroke="#191832" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="14" cy="14" r="5" fill="#fffdf5" stroke="#191832" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<text x="108" y="37" font-size="24" fill="#191832" font-family="Arial,Helvetica,sans-serif" font-weight="800" >Horizon #11</text>
+<text x="108" y="66" font-size="19" fill="#191832" font-family="Microsoft YaHei, PingFang SC, sans-serif" font-weight="500" >评分失败时保留条目 · 个人分支</text>
+<rect x="471" y="26" width="83" height="35" rx="17" fill="#b89afe" stroke="#191832" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="490" y="51" font-size="19" fill="#191832" font-family="Arial,Helvetica,sans-serif" font-weight="800" >PR</text>
+<path d="M526 49L537 38M528 38H537V47" fill="none" stroke="#191832" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

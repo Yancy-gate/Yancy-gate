@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img"><title>Python · C++ · PyTorch · JavaScript · TypeScript · Git · Docker · Linux</title>
+<style>@media (prefers-reduced-motion:no-preference){.bob{animation:bob 4s ease-in-out infinite}.pulse{animation:pulse 3s ease-in-out infinite}.wink{animation:wink 5.5s infinite}.lift{animation:lift 3.6s ease-in-out infinite}.spin{animation:spin 9s linear infinite}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}@keyframes lift{0%,100%{transform:translateY(0)}50%{transform:translateY(5px)}}@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(.62)}}@keyframes wink{0%,44%,48%,100%{transform:scaleY(1)}46%{transform:scaleY(.07)}}@keyframes spin{to{transform:rotate(360deg)}}</style>
+<rect x="1" y="1" width="1198" height="138" rx="24" fill="#191832"/>
+<rect x="8" y="8" width="1184" height="124" rx="18" fill="none" stroke="#524a72" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="translate(109 53)" >
+<text x="0" y="62" font-size="20" fill="#fffdf5" font-family="Arial, sans-serif" font-weight="600" text-anchor="middle">Python</text>
+<g transform="rotate(0)" >
+<path d="M-14 -16V-24Q-14 -30 0 -30Q14 -30 14 -23V-10Q14 -2 7 -2H-7Q-18 -2 -18 8V14H-24Q-31 14 -31 0Q-31 -14 -23 -14H0V-17Z" fill="#5eb6ef"/>
+<circle cx="-7" cy="-23" r="2.5" fill="#191832"/>
+</g>
+<g transform="rotate(180)" >
+<path d="M-14 -16V-24Q-14 -30 0 -30Q14 -30 14 -23V-10Q14 -2 7 -2H-7Q-18 -2 -18 8V14H-24Q-31 14 -31 0Q-31 -14 -23 -14H0V-17Z" fill="#ffdf37"/>
+<circle cx="-7" cy="-23" r="2.5" fill="#191832"/>
+</g>
+</g>
+<circle cx="179" cy="66" r="3" fill="#655f88"/>
+<g transform="translate(249 53)" >
+<text x="0" y="62" font-size="20" fill="#fffdf5" font-family="Arial, sans-serif" font-weight="600" text-anchor="middle">C++</text>
+<path d="M0 -33L30 -16V16L0 33 -30 16V-16Z" fill="#739ef8"/>
+<path d="M0 0L30 -16V16L0 33 -30 16Z" fill="#3979d9"/>
+<path d="M0 0L30 -16V16Z" fill="#315bb8"/>
+<path d="M10 -13A16 16 0 1 0 10 13" fill="none" stroke="#fffdf5" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M5 0h8m-4 -4v8" fill="none" stroke="#fffdf5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M17 0h8m-4 -4v8" fill="none" stroke="#fffdf5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+<circle cx="319" cy="66" r="3" fill="#655f88"/>
+<g transform="translate(389 53)" >
+<text x="0" y="62" font-size="20" fill="#fffdf5" font-family="Arial, sans-serif" font-weight="600" text-anchor="middle">PyTorch</text>
+<path d="M0 -30L-18 -11A25 25 0 1 0 18 -11" fill="none" stroke="#ff724b" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="11" cy="-18" r="5" fill="#ff724b"/>
+</g>
+<circle cx="459" cy="66" r="3" fill="#655f88"/>
+<g transform="translate(529 53)" >
+<text x="0" y="62" font-size="20" fill="#fffdf5" font-family="Arial, sans-serif" font-weight="600" text-anchor="middle">JavaScript</text>
+<rect x="-28" y="-28" width="56" height="56" rx="8" fill="#ffdf37"/>
+<text x="-18" y="20" font-size="32" fill="#191832" font-family="Arial,Helvetica,sans-serif" font-weight="800" >JS</text>
+</g>
+<circle cx="599" cy="66" r="3" fill="#655f88"/>
+<g transform="translate(669 53)" >
+<text x="0" y="62" font-size="20" fill="#fffdf5" font-family="Arial, sans-serif" font-weight="600" text-anchor="middle">TypeScript</text>
+<rect x="-28" y="-28" width="56" height="56" rx="8" fill="#458ef1"/>
+<text x="-18" y="20" font-size="32" fill="#fffdf5" font-family="Arial,Helvetica,sans-serif" font-weight="800" >TS</text>
+</g>
+<circle cx="739" cy="66" r="3" fill="#655f88"/>
+<g transform="translate(809 53)" >
+<text x="0" y="62" font-size="20" fill="#fffdf5" font-family="Arial, sans-serif" font-weight="600" text-anchor="middle">Git</text>
+<g transform="rotate(45)" >
+<rect x="-24" y="-24" width="48" height="48" rx="6" fill="#ff7853"/>
+<path d="M-10 -24V10M-10 -10L10 -10" fill="none" stroke="#191832" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="-10" cy="-10" r="5" fill="#191832"/>
+<circle cx="10" cy="-10" r="5" fill="#191832"/>
+<circle cx="-10" cy="10" r="5" fill="#191832"/>
+</g>
+</g>
+<circle cx="879" cy="66" r="3" fill="#655f88"/>
+<g transform="translate(949 53)" >
+<text x="0" y="62" font-size="20" fill="#fffdf5" font-family="Arial, sans-serif" font-weight="600" text-anchor="middle">Docker</text>
+<rect x="-29" y="-5" width="9" height="9" rx="1" fill="#51c9ff"/>
+<rect x="-18" y="-5" width="9" height="9" rx="1" fill="#51c9ff"/>
+<rect x="-7" y="-5" width="9" height="9" rx="1" fill="#51c9ff"/>
+<rect x="4" y="-5" width="9" height="9" rx="1" fill="#51c9ff"/>
+<rect x="15" y="-5" width="9" height="9" rx="1" fill="#51c9ff"/>
+<rect x="-18" y="-16" width="9" height="9" rx="1" fill="#51c9ff"/>
+<rect x="-7" y="-16" width="9" height="9" rx="1" fill="#51c9ff"/>
+<rect x="4" y="-16" width="9" height="9" rx="1" fill="#51c9ff"/>
+<rect x="-7" y="-27" width="9" height="9" rx="1" fill="#51c9ff"/>
+<path d="M-35 7H18Q28 7 26 2Q20 -2 26 -14Q33 -11 33 -4Q39 -6 43 -2Q38 5 29 5C24 27 -26 37 -35 7Z" fill="#48bdfa"/>
+<circle cx="-18" cy="13" r="2" fill="#191832"/>
+</g>
+<circle cx="1019" cy="66" r="3" fill="#655f88"/>
+<g transform="translate(1089 53)" >
+<text x="0" y="62" font-size="20" fill="#fffdf5" font-family="Arial, sans-serif" font-weight="600" text-anchor="middle">Linux</text>
+<path d="M-15 -9Q-14 -31 0 -31Q15 -31 16 -9Q26 4 28 18L18 17Q0 36 -20 17L-28 18Q-28 4 -15 -9Z" fill="#151321" stroke="#fffdf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="0" cy="9" r="17" fill="#fffdf5"/>
+<circle cx="-6" cy="-12" r="5" fill="#fffdf5"/>
+<circle cx="-5" cy="-11" r="2" fill="#191832"/>
+<g transform="translate(-15 22) rotate(-19)" >
+<rect x="-10" y="-6" width="20" height="12" rx="6" fill="#ffdf37"/>
+</g>
+<circle cx="6" cy="-12" r="5" fill="#fffdf5"/>
+<circle cx="5" cy="-11" r="2" fill="#191832"/>
+<g transform="translate(15 22) rotate(19)" >
+<rect x="-10" y="-6" width="20" height="12" rx="6" fill="#ffdf37"/>
+</g>
+<path d="M0 -9L10 -5L0 1 -10 -5Z" fill="#ffdf37"/>
+</g>
+<g transform="translate(29 43) scale(0.55)" >
+<g transform="" class="pulse">
+<path d="M0 -22 Q3 -3 19 0 Q3 3 0 22 Q-3 3 -19 0 Q-3 -3 0 -22Z" fill="#ffdf37" stroke="#191832" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+<g transform="translate(1168 92) scale(0.6)" >
+<g transform="" class="pulse">
+<path d="M0 -22 Q3 -3 19 0 Q3 3 0 22 Q-3 3 -19 0 Q-3 -3 0 -22Z" fill="#ff71ac" stroke="#191832" stroke-width="3.6" stroke-linejoin="round" stroke-linecap="round"/>
+</g>
+</g>
+</svg>
